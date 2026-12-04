@@ -95,12 +95,11 @@ html[lang="ar"] .btn{font:600 16px/1 var(--arabic);letter-spacing:0}
 .btn:hover svg{transform:translateX(4px)}
 html[dir="rtl"] .btn svg.arrow{transform:scaleX(-1)}
 html[dir="rtl"] .btn:hover svg.arrow{transform:scaleX(-1) translateX(4px)}
-.portrait{position:relative;margin:0;perspective:1200px}
-.portrait .frame{position:relative;border-radius:28px;transform-style:preserve-3d;transition:transform .9s var(--ease)}
+.portrait{position:relative;margin:0;perspective:1200px;justify-self:end;width:min(100%,400px,calc(64svh * .8))}.portrait .frame{position:relative;border-radius:28px;transform-style:preserve-3d;transition:transform .9s var(--ease)}
 .portrait .frame::before{content:"";position:absolute;inset:-1px;border-radius:29px;padding:1px;background:conic-gradient(from var(--a,0deg),transparent 0 25%,var(--gold-3) 40%,var(--gold) 50%,transparent 65% 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:rot 6s linear infinite;z-index:2}
 @property --a{syntax:"<angle>";initial-value:0deg;inherits:false}
 @keyframes rot{to{--a:360deg}}
-.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:28px;filter:grayscale(.25) contrast(1.06) brightness(.92);transition:filter .8s}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:28px;filter:grayscale(.25) contrast(1.06) brightness(.92);transition:filter .8s}
 .portrait:hover img{filter:none}
 .portrait .shade{position:absolute;inset:0;border-radius:28px;background:linear-gradient(180deg,transparent 55%,rgba(5,5,5,.85) 100%);pointer-events:none}
 .portrait figcaption{position:absolute;inset-inline:26px;bottom:24px;display:flex;justify-content:space-between;align-items:end;gap:14px;z-index:3;transform:translateZ(40px)}
@@ -331,7 +330,6 @@ html[lang="ar"] .big-name{font:600 clamp(48px,10vw,170px)/1.3 var(--arabic);lett
   .menu-btn{display:grid;place-items:center}
   .hero{padding:130px 0 90px;min-height:auto}
   .hero .wrap{grid-template-columns:1fr;gap:64px}
-  .portrait{max-width:460px}
   .scroll-cue{display:none}
   .stats{grid-template-columns:repeat(2,1fr)}
   .stats div{padding:40px 22px}
@@ -356,3 +354,7 @@ html[lang="ar"] .big-name{font:600 clamp(48px,10vw,170px)/1.3 var(--arabic);lett
   .stats dt{font-size:50px}
   .hero h1{font-size:clamp(50px,15vw,80px)}
 }
+
+/* Portrait sizing per device */
+@media (max-width:880px){.portrait{justify-self:center;width:min(100%,340px,calc(58svh * .8))}}
+@media (max-width:620px){.portrait{width:min(78%,290px)}.portrait figcaption{inset-inline:16px;bottom:14px;flex-direction:column;align-items:flex-start;gap:10px}.portrait figcaption span{max-width:none}.portrait .badge-live{font-size:11.5px;padding:7px 12px;white-space:nowrap}.portrait figcaption strong{font-size:34px}.portrait figcaption span{font-size:12px}}
