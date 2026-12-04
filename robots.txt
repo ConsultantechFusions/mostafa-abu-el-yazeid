@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://consultantechfusions.github.io/mostafa-abu-el-yazeid/sitemap.xml
