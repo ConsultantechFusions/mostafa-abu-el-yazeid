@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://consultantechfusions.github.io/mostafa-abu-el-yazeid/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://consultantechfusions.github.io/mostafa-abu-el-yazeid/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://consultantechfusions.github.io/mostafa-abu-el-yazeid/ar.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://consultantechfusions.github.io/mostafa-abu-el-yazeid/"/>
   </url>
   <url>
     <loc>https://consultantechfusions.github.io/mostafa-abu-el-yazeid/ar.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://consultantechfusions.github.io/mostafa-abu-el-yazeid/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://consultantechfusions.github.io/mostafa-abu-el-yazeid/ar.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://consultantechfusions.github.io/mostafa-abu-el-yazeid/"/>
@@ -24,4 +24,5 @@
   </url>
   <url><loc>https://consultantechfusions.github.io/mostafa-abu-el-yazeid/projects.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://consultantechfusions.github.io/mostafa-abu-el-yazeid/industrial-ai.html</loc></url>
+<url><loc>https://consultantechfusions.github.io/mostafa-abu-el-yazeid/products.html</loc><lastmod>2026-12-10</lastmod></url>
 </urlset>
